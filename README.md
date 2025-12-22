@@ -3,7 +3,7 @@ Ph.D candidate at Temple University 🏫🖥️<br>Currently working on Evolutio
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/axl-giraldo-cepeda-3881b9151) [![Twitter](https://img.shields.io/twitter/follow/:@wild_malaria)](https://twitter.com/@wild_malaria)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/axl-giraldo-cepeda-3881b9151) [![Twitter](https://img.shields.io/twitter/follow/wild_malaria)](https://twitter.com/@wild_malaria)
 [Personal webPage](https://img.shields.io/badge/github-repo-blue?logo=github)](https://asgiraldoc.github.io/)
 
 # 💻 Tech Stack:
