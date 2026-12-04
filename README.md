@@ -1,12 +1,12 @@
 # Axl S. Cepeda
 
-**Pathogen genomics · Population & evolutionary genomics · Machine learning**
+**Pathogen genomics · Population & evolutionary genetics · Machine learning**
 
 PhD in Biology (Temple University, 2026) · Visiting Scholar, [Escalante Lab](https://igem.temple.edu/)
 
-I study the evolution of malaria parasites (*Plasmodium*) and other haemosporidians, and mpox virus, combining
-comparative and population genomics, phylogenomics and machine learning, and I build the software that makes
-those analyses reproducible.
+I study the evolution of malaria parasites (*Plasmodium*) and other infectious-disease agents
+(*Leptospira*, mpox virus), combining comparative and population genomics, phylogenomics and machine learning,
+and I build the software that makes those analyses reproducible.
 
 [![Website](https://img.shields.io/badge/Website-asgiraldoc.github.io-2ea44f)](https://asgiraldoc.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Mxpv7hMAAAAJ&hl=en)
