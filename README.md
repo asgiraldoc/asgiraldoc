@@ -25,7 +25,6 @@ and I build the software that makes those analyses reproducible.
 | [**plasmodium-species-delimitation-popgenomics**](https://github.com/asgiraldoc/plasmodium-species-delimitation-popgenomics) | Species delimitation across *Plasmodium* from 84 genomes: phylogenomics, BPP and mPTP, population structure and gene flow |
 | [**evolutionary-history-p-cynomolgi**](https://github.com/asgiraldoc/evolutionary-history-p-cynomolgi) | Evolutionary history of *Plasmodium cynomolgi*: hybrid genome assembly and introgression tests under the multispecies coalescent (BPP) |
 | [**Macro-evolutionary Pangenomics**](https://github.com/asgiraldoc/Macro-evolutionary-Pangenomics-of-the-Plasmodium-monkey-clade) | Pangenome graphs applied across the *Plasmodium* monkey-parasite clade |
-| [**phd-dissertation-latex**](https://github.com/asgiraldoc/phd-dissertation-latex) | PhD dissertation as a modular LaTeX project: XeLaTeX, biblatex APA 7, Temple Graduate School handbook compliance |
 
 
 I also develop reproducible pathogen-genomics workflows for [BRC Analytics / Galaxy Project](https://brc-analytics.org).
