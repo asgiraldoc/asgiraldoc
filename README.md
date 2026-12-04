@@ -20,7 +20,7 @@ and I build the software that makes those analyses reproducible.
 |---|---|
 | [**MalariGEM**](https://github.com/asgiraldoc/MalariGEM) | Genomic data explorer for six human malaria species (37k samples, 24M variants): REST API, web UI and VCF-to-Zarr release builder |
 | [**plasmodium-variant-calling**](https://github.com/asgiraldoc/plasmodium-variant-calling) | SLURM + bcftools pipeline: 3,818 genomes of five *Plasmodium* species from public SRA data, built with Orbit (BRC Analytics) |
-| [**HmtG-PacBio-Pipeline**](https://github.com/asgiraldoc/HmtG-PacBio-Pipeline) | Variational autoencoder that sorts PacBio HiFi mitochondrial reads into parasite haplotypes and species in mixed infections |
+| [**HmtG-PacBio-Pipeline**](https://github.com/asgiraldoc/HmtG-PacBio-Pipeline) | Machine learning method (Variational autoencoder) that sorts PacBio HiFi mitochondrial reads into parasite haplotypes and species in mixed infections |
 | [**structural-plasmodium-genome-evolution**](https://github.com/asgiraldoc/structural-plasmodium-genome-evolution) | Hybrid assembly of four *Plasmodium* genomes and comparative analysis of their structural evolution: ancestral karyotypes, pangenome graphs, synteny, gene families and duplication |
 | [**Macro-evolutionary Pangenomics**](https://github.com/asgiraldoc/Macro-evolutionary-Pangenomics-of-the-Plasmodium-monkey-clade) | Pangenome graphs applied across the *Plasmodium* monkey-parasite clade |
 | [**Leptospira hybrid assembly workshop**](https://github.com/asgiraldoc/Leptospira_GenomeAssembly_Workshop) | Hybrid (long + short read) genome assembly in Galaxy |
