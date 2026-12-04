@@ -2,7 +2,7 @@
 
 **Pathogen genomics · Population & evolutionary genomics · Machine learning**
 
-PhD in Biology (Temple University, 2026) · Visiting Scholar, [Escalante Lab](https://igem.temple.edu/)
+PhD in Evolutionary Biology (Temple University, 2026) · Visiting Scholar, [Escalante Lab](https://igem.temple.edu/)
 
 I study the evolution of malaria parasites (*Plasmodium*) and other infectious-disease agents
 (*Haemoporidian*, *Leptospira*, MonkeyPox virus), combining comparative and population genomics, phylogenomics and machine learning,
