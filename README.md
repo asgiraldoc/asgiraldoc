@@ -23,6 +23,7 @@ and I build the software that makes those analyses reproducible.
 | [**HmtG-PacBio-Pipeline**](https://github.com/asgiraldoc/HmtG-PacBio-Pipeline) | Machine learning method (Variational autoencoder) that sorts PacBio HiFi mitochondrial reads into parasite haplotypes and species in mixed infections |
 | [**structural-plasmodium-genome-evolution**](https://github.com/asgiraldoc/structural-plasmodium-genome-evolution) | Hybrid assembly of four *Plasmodium* genomes and comparative analysis of their structural evolution: ancestral karyotypes, pangenome graphs, synteny, gene families and duplication |
 | [**plasmodium-species-delimitation-popgenomics**](https://github.com/asgiraldoc/plasmodium-species-delimitation-popgenomics) | Species delimitation across *Plasmodium* from 84 genomes: phylogenomics, BPP and mPTP, population structure and gene flow |
+| [**evolutionary-history-p-cynomolgi**](https://github.com/asgiraldoc/evolutionary-history-p-cynomolgi) | Evolutionary history of *Plasmodium cynomolgi*: hybrid genome assembly and introgression tests under the multispecies coalescent (BPP) |
 | [**Macro-evolutionary Pangenomics**](https://github.com/asgiraldoc/Macro-evolutionary-Pangenomics-of-the-Plasmodium-monkey-clade) | Pangenome graphs applied across the *Plasmodium* monkey-parasite clade |
 
 
