@@ -23,6 +23,6 @@ and I build the software that makes those analyses reproducible.
 | [**HmtG-PacBio-Pipeline**](https://github.com/asgiraldoc/HmtG-PacBio-Pipeline) | Machine learning method (Variational autoencoder) that sorts PacBio HiFi mitochondrial reads into parasite haplotypes and species in mixed infections |
 | [**structural-plasmodium-genome-evolution**](https://github.com/asgiraldoc/structural-plasmodium-genome-evolution) | Hybrid assembly of four *Plasmodium* genomes and comparative analysis of their structural evolution: ancestral karyotypes, pangenome graphs, synteny, gene families and duplication |
 | [**Macro-evolutionary Pangenomics**](https://github.com/asgiraldoc/Macro-evolutionary-Pangenomics-of-the-Plasmodium-monkey-clade) | Pangenome graphs applied across the *Plasmodium* monkey-parasite clade |
-| [**Leptospira hybrid assembly workshop**](https://github.com/asgiraldoc/Leptospira_GenomeAssembly_Workshop) | Hybrid (long + short read) genome assembly in Galaxy |
+
 
 I also develop reproducible pathogen-genomics workflows for [BRC Analytics / Galaxy Project](https://brc-analytics.org).
