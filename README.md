@@ -1,6 +1,6 @@
 # Axl S. Cepeda
 
-**Pathogen genomics · Population & evolutionary genetics · Machine learning**
+**Pathogen genomics · Population & evolutionary genomics · Machine learning**
 
 PhD in Biology (Temple University, 2026) · Visiting Scholar, [Escalante Lab](https://igem.temple.edu/)
 
