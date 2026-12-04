@@ -18,7 +18,8 @@ and I build the software that makes those analyses reproducible.
 
 | Project | What it does |
 |---|---|
-| [**MalariaGEN-Pf8-Data-Retrieval-Proxy**](https://github.com/asgiraldoc/MalariaGEN-Pf8-Data-Retrieval-Proxy) | REST API + interactive explorer over MalariaGEN *P. falciparum* Pf8 (~33k samples, 12.5M variants, cloud Zarr) |
+| [**MalariGEM**](https://github.com/asgiraldoc/MalariGEM) | Genomic data explorer for six human malaria species (37k samples, 24M variants): REST API, web UI and VCF-to-Zarr release builder |
+| [**plasmodium-variant-calling**](https://github.com/asgiraldoc/plasmodium-variant-calling) | SLURM + bcftools pipeline: 3,818 genomes of five *Plasmodium* species from public SRA data, built with Orbit (BRC Analytics) |
 | [**HmtG-PacBio-Pipeline**](https://github.com/asgiraldoc/HmtG-PacBio-Pipeline) | Variational autoencoder that sorts PacBio HiFi mitochondrial reads into parasite haplotypes and species in mixed infections |
 | [**plasmodium-coatneyi-t2t**](https://github.com/asgiraldoc/plasmodium-coatneyi-t2t) | Telomere-to-telomere genome of *Plasmodium coatneyi* |
 | [**Macro-evolutionary Pangenomics**](https://github.com/asgiraldoc/Macro-evolutionary-Pangenomics-of-the-Plasmodium-monkey-clade) | Pangenome graphs applied across the *Plasmodium* monkey-parasite clade |
